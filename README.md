@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.svg" width="100%" alt="Road Segmentation on KITTI: A fully convolutional network that paints every road pixel"></p>
 
+> *A learning project from 2018, kept for reference and no longer maintained. Newer work is on [the project map](https://sharathsrini.github.io/map/).*
+
 Instead of a box around the road, this network decides for **every pixel** whether it is drivable road. It reuses a VGG16 image classifier as the encoder, replaces its final layers with 1×1 convolutions, and upsamples back to full resolution with skip connections so the road edges stay sharp.
 
 ### How it works
@@ -44,6 +46,10 @@ python main.py
 ```
 
 Built during the Udacity Self-Driving Car Engineer Nanodegree; [`helper.py`](helper.py) and the tests are Udacity's starter code.
+
+### Credits
+
+A project of Udacity's Self-Driving Car Engineer Nanodegree. `helper.py`, `project_tests.py` and the outline of `main.py` are Udacity's. The network is FCN-8 by Long, Shelhamer and Darrell, 2015, and the images are from the [KITTI road benchmark](https://www.cvlibs.net/datasets/kitti/eval_road.php).
 
 ---
 
